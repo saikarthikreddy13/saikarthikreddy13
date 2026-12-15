@@ -9,6 +9,7 @@ I build data dashboards, analysis projects and web applications, and I'm looking
 
 | Project | What it does | Tech |
 |---|---|---|
+| [FreshCart Customer & Basket Analytics](https://github.com/saikarthikreddy13/freshcart-analytics) | Analysis of 3.35M grocery orders from 206K customers (Instacart 2017 data): customer segments, peak ordering times, habit-forming products and products bought together, presented in a 6-page Power BI dashboard with recommendations | Python, Pandas, MySQL, SQL, Power BI, DAX |
 | [Bhanu Shree Tiles ERP](https://github.com/saikarthikreddy13/BhanuShreeTiles) | Business management system for a tiles business: inventory, sales, invoicing, purchases, finance, HR and role-based access, plus the public website | Python, Flask, MySQL, JavaScript |
 | [Ecommerce Churn Analysis](https://github.com/saikarthikreddy13/Ecommerce-Churn-Analysis-PowerBI) | 3-page Power BI dashboard showing churn drivers and at-risk customers | Power BI, DAX, Power Query |
 | [HR Analytics EDA](https://github.com/saikarthikreddy13/hr-analytics-mnc-eda) | Analysis of MNC HR data: attrition, salary, performance and hiring trends | Python, Pandas, Matplotlib, Seaborn |
